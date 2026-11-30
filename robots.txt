@@ -1,0 +1,25 @@
+# Domain-root robots.txt for alfredqianqian.github.io
+# Governs the GitHub Pages project site at /Business-Investment-Intelligence/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://alfredqianqian.github.io/Business-Investment-Intelligence/sitemap.xml
