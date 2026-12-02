@@ -1,10 +1,16 @@
-EngD candidate at The Hong Kong Polytechnic University. I study review governance for AI-generated analytical documents and maintain open methodology for business and investment analysis.
-
-## Research
-
-My work focuses on claim-level review of AI-generated documents, design science research, and evidence standards for AI-assisted analysis.
+EngD candidate in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University. My research examines how AI-generated analytical work should be reviewed, and how digital intermediaries and clinical AI systems are governed in practice.
 
 ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384)
+
+## Research domains
+
+- AI and digital intermediaries. AI-enabled transformation of multi-channel digital intermediaries, analysed through dynamic capabilities, transaction cost economics, and information asymmetry. Published in *Electronic Markets* (2026).
+- Clinical AI and large language models. How LLMs fit into clinical trial recruitment workflows, including governance costs, privacy constraints, human oversight, and economic outcomes. Published in *JMIR AI* (2026).
+- Review governance for AI-generated documents. Claim-level review of analytical outputs and evidence standards for AI-assisted analysis, developed through design science research.
+
+## Industry perspective
+
+Corporate strategy experience across digital platform businesses and AI-native hardware products. That practitioner background shapes the questions I bring to published research and open methodology work alike.
 
 ## Publications
 
