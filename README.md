@@ -1,28 +1,29 @@
-EngD candidate in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University. My research examines how AI-generated analytical work should be reviewed, and how digital intermediaries and clinical AI systems are governed in practice.
+EngD candidate in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University. My research asks how AI reshapes the production, review, and coordination of knowledge-intensive work, and how organisations govern AI-enabled business and clinical workflows.
 
 ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384)
 
-## Research domains
+## Research interests
 
-- AI and digital intermediaries. AI-enabled transformation of multi-channel digital intermediaries, analysed through dynamic capabilities, transaction cost economics, and information asymmetry. Published in *Electronic Markets* (2026).
-- Clinical AI and large language models. How LLMs fit into clinical trial recruitment workflows, including governance costs, privacy constraints, human oversight, and economic outcomes. Published in *JMIR AI* (2026).
-- Review governance for AI-generated documents. Claim-level review of analytical outputs and evidence standards for AI-assisted analysis, developed through design science research.
+- AI and digital intermediation. How AI changes the capabilities, economics, and governance of multi-channel digital intermediaries, through dynamic capabilities theory, transaction cost economics, and information asymmetry.
+- Clinical AI and large language models. How LLM-enabled systems enter clinical trial recruitment, and what that means for human oversight, privacy constraints, governance cost, and economic outcomes.
+- Review governance for AI-generated analytical work. Claim-level review, evidence traceability, and structured human oversight of analytical outputs produced with AI.
+
+## Selected publications
+
+- "AI-enabled transformation of multi-channel digital intermediaries: A dynamic capabilities, transaction cost, and information asymmetry perspective." *Electronic Markets* (2026). [DOI 10.1007/s12525-026-00952-6](https://doi.org/10.1007/s12525-026-00952-6).
+- "Large Language Models in Clinical Trial Recruitment: Sociotechnical and Economic Framework Development Study." *JMIR AI* (2026). [DOI 10.2196/95899](https://doi.org/10.2196/95899).
+
+## Open research and methodology
+
+- [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) is an open-source AI agent skill and analytical methodology for industry research, commercial and financial due diligence, quality of earnings, and valuation. It includes reproducible cases, evaluation procedures, and a public documentation site. Current release v1.1.8, [Zenodo DOI 10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188).
+- [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is an evidence-led research collection on AI products and businesses as the carriers that deliver AI capability to customers. It holds 26 cases, 27 entities, and 30 entity-period records with controlled evidence registers and a CI-validated dataset. Current release v2.1.0, [Zenodo DOI 10.5281/zenodo.24736979](https://doi.org/10.5281/zenodo.24736979).
+
+The two projects study different objects: established businesses and investment value in BII, and AI products with their value-capture mechanisms in the Casebook. They share an evidence standard but remain independent research projects.
 
 ## Industry perspective
 
-Corporate strategy experience across digital platform businesses and AI-native hardware products. That practitioner background shapes the questions I bring to published research and open methodology work alike.
-
-## Publications
-
-- "AI-enabled transformation of multi-channel digital intermediaries: A dynamic capabilities, transaction cost, and information asymmetry perspective." Electronic Markets (2026). [DOI 10.1007/s12525-026-00952-6](https://doi.org/10.1007/s12525-026-00952-6).
-- "Large Language Models in Clinical Trial Recruitment: Sociotechnical and Economic Framework Development Study." JMIR AI (2026). [DOI 10.2196/95899](https://doi.org/10.2196/95899).
-
-## Open projects
-
-[Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) is an open-source AI agent skill and public methodology for commercial and financial due diligence, quality of earnings, and valuation. Current release v1.1.8, archived on Zenodo as [10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188). [Documentation site](https://alfredqianqian.github.io/Business-Investment-Intelligence/).
-
-[AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is a separate case collection on AI-native startups, one-person companies, and small teams.
+Corporate strategy work across digital platforms, healthcare technology, and AI-enabled products, including new-business development. That background keeps the research questions close to operational constraints.
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/qqian/) · [GitHub](https://github.com/AlfredQianQian)
+[LinkedIn](https://www.linkedin.com/in/qqian/) · [ORCID](https://orcid.org/0009-0000-3578-4384) · [GitHub](https://github.com/AlfredQianQian)
