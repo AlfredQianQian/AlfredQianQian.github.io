@@ -4,9 +4,9 @@ ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384)
 
 ## Research interests
 
-- AI and digital intermediation. How AI changes the capabilities, economics, and governance of multi-channel digital intermediaries, through dynamic capabilities theory, transaction cost economics, and information asymmetry.
-- Clinical AI and large language models. How LLM-enabled systems enter clinical trial recruitment, and what that means for human oversight, privacy constraints, governance cost, and economic outcomes.
-- Review governance for AI-generated analytical work. Claim-level review, evidence traceability, and structured human oversight of analytical outputs produced with AI.
+- AI and digital intermediation. How AI reshapes the capabilities, economics, and governance of multi-channel digital intermediaries, drawing on dynamic capabilities theory, transaction cost economics, and information asymmetry theory.
+- Clinical AI and large language models. How LLM-enabled systems can be integrated into clinical trial recruitment workflows, and how privacy constraints, human oversight, and governance costs shape operational and economic outcomes.
+- Review governance for AI-generated analytical work. How AI-generated analytical outputs can be made reviewable through claim-level assessment, evidence traceability, and structured human oversight.
 
 ## Selected publications
 
@@ -15,14 +15,14 @@ ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384)
 
 ## Open research and methodology
 
-- [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) is an open-source AI agent skill and analytical methodology for industry research, commercial and financial due diligence, quality of earnings, and valuation. It includes reproducible cases, evaluation procedures, and a public documentation site. Current release v1.1.8, [Zenodo DOI 10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188).
-- [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is an evidence-led research collection on AI products and businesses as the carriers that deliver AI capability to customers. It holds 26 cases, 27 entities, and 30 entity-period records with controlled evidence registers and a CI-validated dataset. Current release v2.1.0, [Zenodo DOI 10.5281/zenodo.24736979](https://doi.org/10.5281/zenodo.24736979).
+- [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) is an open-source AI agent skill and analytical methodology for industry research, commercial and financial due diligence, quality of earnings, and valuation. It includes reproducible cases, evaluation procedures, and a public documentation site. Current release v1.1.8, [Zenodo DOI 10.5281/zenodo.24707188](https://doi.org/10.5281/zenodo.24707188). [Documentation site](https://alfredqianqian.github.io/Business-Investment-Intelligence/).
+- [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is an evidence-led research collection on AI products and businesses as the carriers that deliver AI capability to customers. It holds 26 cases, 27 entities, and 30 entity-period records with controlled evidence registers and a CI-validated dataset. Current release v2.1.0, [Zenodo DOI 10.5281/zenodo.24736979](https://doi.org/10.5281/zenodo.24736979). [Documentation site](https://alfredqianqian.github.io/ai-native-business-casebook/).
 
 The two projects study different objects: established businesses and investment value in BII, and AI products with their value-capture mechanisms in the Casebook. They share an evidence standard but remain independent research projects.
 
 ## Industry perspective
 
-Corporate strategy work across digital platforms, healthcare technology, and AI-enabled products, including new-business development. That background keeps the research questions close to operational constraints.
+My industry experience spans corporate strategy, business planning, and new-business development across digital platforms, healthcare technology, and AI-enabled products. This practitioner background informs my research questions and keeps my methodological work grounded in real-world operational constraints.
 
 ## Elsewhere
 
