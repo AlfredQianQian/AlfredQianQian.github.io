@@ -1,6 +1,14 @@
-EngD candidate in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University. My research asks how AI reshapes the production, review, and coordination of knowledge-intensive work, and how organisations govern AI-enabled business and clinical workflows.
+**Corporate Strategy | AI-Enabled Business Transformation | Business Model Innovation**
 
-ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384)
+I work at the intersection of corporate strategy, business model innovation, and emerging technologies. My professional experience spans digital platforms, healthcare technology, and AI-enabled products.
+
+My work covers corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business incubation. I focus on translating market and technological shifts, particularly AI, into strategic choices, viable business models, and sustainable growth opportunities.
+
+Alongside industry practice, I am an EngD candidate at The Hong Kong Polytechnic University, where my research examines AI-enabled business transformation, digital intermediaries, and the governance of AI-generated analytical work. ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384).
+
+## Professional experience
+
+My industry experience spans digital platforms, healthcare technology, and AI-enabled hardware businesses. Across these settings I have worked on corporate and business-unit strategy, strategic planning, market intelligence, investment and partnership assessment, and new-business incubation. This practitioner perspective informs my research into how AI reshapes business models, organisational capabilities, intermediation structures, and analytical decision-making.
 
 ## Research interests
 
@@ -19,10 +27,6 @@ ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384)
 - [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is an evidence-led research collection on AI products and businesses as the carriers that deliver AI capability to customers. It holds 26 cases, 27 entities, and 30 entity-period records with claim-level evidence registers, a completed evidence-coverage audit, and a CI-validated dataset. Current release v2.4.5, [Zenodo DOI 10.5281/zenodo.24746922](https://doi.org/10.5281/zenodo.24746922). [Documentation site](https://alfredqianqian.github.io/ai-native-business-casebook/).
 
 The two projects study different objects: established businesses and investment value in BII, and AI products with their value-capture mechanisms in the Casebook. They share an evidence standard but remain independent research projects.
-
-## Industry perspective
-
-My industry experience spans corporate strategy, business planning, and new-business development across digital platforms, healthcare technology, and AI-enabled products. This practitioner background informs my research questions and keeps my methodological work grounded in real-world operational constraints.
 
 ## Elsewhere
 
