@@ -1,12 +1,12 @@
 Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
 
-My industry experience spans corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business development across digital platforms, healthcare technology, and AI-enabled products.
+My work covers corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business development.
 
 Alongside industry practice, my research at The Hong Kong Polytechnic University examines AI-enabled business transformation, digital intermediation, and the governance of AI-generated analytical work. ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384).
 
 ## Professional experience
 
-My industry experience spans digital platforms, healthcare technology, and AI-enabled hardware businesses. Across these settings I have worked on corporate and business-unit strategy, strategic planning, market intelligence, investment and partnership assessment, and new-business incubation. This practitioner perspective informs my research into how AI reshapes business models, organisational capabilities, intermediation structures, and analytical decision-making.
+My industry experience spans digital platforms, healthcare technology, and AI-enabled hardware businesses. Across these sectors I have worked on strategic decision-making, business development, investment and partnership assessment, and new-venture incubation. That background is where the research questions come from.
 
 ## Research interests
 
