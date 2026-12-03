@@ -1,8 +1,4 @@
-**Corporate Strategy | AI-Enabled Business Transformation | Business Model Innovation**
-
-A corporate strategy practitioner and researcher exploring how AI reshapes businesses.
-
-I work at the intersection of corporate strategy, business model innovation, and emerging technologies. My professional experience spans digital platforms, healthcare technology, and AI-enabled products.
+A corporate strategy practitioner and researcher exploring how AI reshapes businesses. I work across corporate strategy, business model innovation, and AI-enabled business transformation, with professional experience in digital platforms, healthcare technology, and AI-enabled products.
 
 My work covers corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business incubation. I focus on translating market and technological shifts, particularly AI, into strategic choices, viable business models, and sustainable growth opportunities.
 
