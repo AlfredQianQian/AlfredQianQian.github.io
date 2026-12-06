@@ -29,3 +29,17 @@ The two projects study different objects: established businesses and investment 
 ## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/qqian/) · [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-3578-4384) · [BII documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/) · [Casebook documentation](https://alfredqianqian.github.io/ai-native-business-casebook/) · [GitHub](https://github.com/AlfredQianQian)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Qian Qian",
+  "alternateName": ["Alfred Qian", "钱前"],
+  "url": "https://alfredqianqian.github.io/",
+  "sameAs": [
+    "https://www.linkedin.com/in/qqian/",
+    "https://orcid.org/0009-0000-3578-4384"
+  ]
+}
+</script>
