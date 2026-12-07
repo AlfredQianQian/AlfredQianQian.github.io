@@ -28,7 +28,7 @@ The two projects study different objects: established businesses and investment 
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/qqian/) · [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-3578-4384) · [BII documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/) · [Casebook documentation](https://alfredqianqian.github.io/ai-native-business-casebook/) · [GitHub](https://github.com/AlfredQianQian)
+[LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/) · [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-3578-4384) · [BII documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/) · [Casebook documentation](https://alfredqianqian.github.io/ai-native-business-casebook/) · [GitHub](https://github.com/AlfredQianQian)
 
 <script type="application/ld+json">
 {
@@ -38,7 +38,7 @@ The two projects study different objects: established businesses and investment 
   "alternateName": ["Alfred Qian", "钱前"],
   "url": "https://alfredqianqian.github.io/",
   "sameAs": [
-    "https://www.linkedin.com/in/qqian/",
+    "https://www.linkedin.com/in/qian-qian-alfred/",
     "https://orcid.org/0009-0000-3578-4384"
   ]
 }
