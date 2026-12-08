@@ -123,6 +123,13 @@ The two projects study different objects: established businesses and investment 
       "datePublished": "2026-05-20T00:00:00+08:00",
       "identifier": "10.2196/95899",
       "url": "https://doi.org/10.2196/95899",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://alfredqianqian.github.io/jmir-ai-lecra-infographic.png",
+        "width": 3200,
+        "height": 2000,
+        "caption": "Infographic of the LECRA framework: four layers of the closed loop and six moderators of recruitment performance."
+      },
       "isPartOf": { "@type": "Periodical", "name": "JMIR AI" },
       "publisher": { "@type": "Organization", "name": "JMIR Publications" }
     }
