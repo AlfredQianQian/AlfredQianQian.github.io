@@ -33,13 +33,90 @@ The two projects study different objects: established businesses and investment 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Qian Qian",
-  "alternateName": ["Alfred Qian", "钱前"],
-  "url": "https://alfredqianqian.github.io/",
-  "sameAs": [
-    "https://www.linkedin.com/in/qian-qian-alfred/",
-    "https://orcid.org/0009-0000-3578-4384"
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://alfredqianqian.github.io/#profilepage",
+      "url": "https://alfredqianqian.github.io/",
+      "name": "Qian Qian (Alfred) | Corporate Strategy & AI Researcher",
+      "inLanguage": "en",
+      "mainEntity": { "@id": "https://alfredqianqian.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://alfredqianqian.github.io/#person",
+      "name": "Qian Qian",
+      "alternateName": ["QIAN QIAN", "Qian Qian (Alfred)", "Alfred Qian", "钱前"],
+      "givenName": "Qian",
+      "familyName": "Qian",
+      "jobTitle": "Corporate Strategy & AI Researcher",
+      "description": "Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.",
+      "url": "https://alfredqianqian.github.io/",
+      "image": "https://avatars.githubusercontent.com/u/37129373?v=4",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0000-3578-4384",
+          "url": "https://orcid.org/0009-0000-3578-4384"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google Scholar",
+          "value": "s3l0J4QAAAAJ",
+          "url": "https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en"
+        }
+      ],
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "The Hong Kong Polytechnic University",
+        "url": "https://www.polyu.edu.hk/"
+      },
+      "knowsAbout": [
+        "Corporate strategy",
+        "Strategic planning",
+        "AI-enabled business transformation",
+        "Business model innovation",
+        "New venture incubation",
+        "Digital intermediation",
+        "Dynamic capabilities",
+        "Transaction cost economics",
+        "Information asymmetry",
+        "Clinical AI",
+        "Large language models",
+        "Review governance for AI-generated analytical work",
+        "Business and investment due diligence"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/qian-qian-alfred/",
+        "https://orcid.org/0009-0000-3578-4384",
+        "https://github.com/AlfredQianQian",
+        "https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en"
+      ],
+      "mainEntityOfPage": { "@id": "https://alfredqianqian.github.io/#profilepage" }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1007/s12525-026-00952-6",
+      "name": "AI-enabled transformation of multi-channel digital intermediaries: A dynamic capabilities, transaction cost, and information asymmetry perspective",
+      "author": { "@id": "https://alfredqianqian.github.io/#person" },
+      "datePublished": "2026",
+      "identifier": "10.1007/s12525-026-00952-6",
+      "url": "https://doi.org/10.1007/s12525-026-00952-6",
+      "isPartOf": { "@type": "Periodical", "name": "Electronic Markets" },
+      "publisher": { "@type": "Organization", "name": "Springer Nature" }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.2196/95899",
+      "name": "Large Language Models in Clinical Trial Recruitment: Sociotechnical and Economic Framework Development Study",
+      "author": { "@id": "https://alfredqianqian.github.io/#person" },
+      "datePublished": "2026",
+      "identifier": "10.2196/95899",
+      "url": "https://doi.org/10.2196/95899",
+      "isPartOf": { "@type": "Periodical", "name": "JMIR AI" },
+      "publisher": { "@type": "Organization", "name": "JMIR Publications" }
+    }
   ]
 }
 </script>
