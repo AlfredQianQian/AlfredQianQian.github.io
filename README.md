@@ -104,6 +104,13 @@ The two projects study different objects: established businesses and investment 
       "datePublished": "2026-11-17T00:00:00+08:00",
       "identifier": "10.1007/s12525-026-00952-6",
       "url": "https://doi.org/10.1007/s12525-026-00952-6",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://alfredqianqian.github.io/em-amcia-infographic.png",
+        "width": 3200,
+        "height": 2000,
+        "caption": "Infographic of the AMCIA framework: matching the AI mode to the channel in multi-channel digital intermediation."
+      },
       "isPartOf": { "@type": "Periodical", "name": "Electronic Markets" },
       "publisher": { "@type": "Organization", "name": "Springer Nature" }
     },
