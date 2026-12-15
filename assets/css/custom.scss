@@ -1,7 +1,7 @@
 ---
 ---
-/* Personal site visual refresh — palette, typography and spacing only.
-   No changes to content, copy or section structure. */
+/* Personal site visual refresh — palette, typography, spacing,
+   sidebar intro and pill-style link buttons. Copy unchanged. */
 
 body {
   background-color: #fbfaf8;
@@ -24,14 +24,12 @@ h2 {
   font-weight: 600;
 }
 
-section > p:first-of-type {
-  font-size: 17px;
-  line-height: 1.65;
-  color: #1f2937;
-}
-
 a {
-  color: #1f4e79;
+  color: #1a56a0;
+  text-decoration: underline;
+  text-decoration-color: rgba(26, 86, 160, 0.35);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
   transition: color 0.15s ease;
 }
 
@@ -61,10 +59,41 @@ header p.view a {
   letter-spacing: 0.02em;
 }
 
-header p.view a:hover {
+header p.view a,
+section a.link-btn {
+  text-decoration: none;
+}
+
+header p.view a:hover,
+section a.link-btn:hover {
   text-decoration: none;
   border-color: #1f4e79;
   color: #1f4e79;
+  background: #f4f7fb;
+}
+
+section a.link-btn {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid #d8d2c6;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  margin: 2px 0;
+}
+
+.sidebar-intro {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #e6e1d7;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.sidebar-intro p {
+  color: #4b5563;
+  margin: 0 0 0.9em;
 }
 
 section ul {
