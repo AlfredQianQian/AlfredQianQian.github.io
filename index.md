@@ -1,6 +1,5 @@
 ---
-seo_tag:
-  title: "Qian Qian (Alfred) | Corporate Strategy & AI Researcher"
+seo_title: "Qian Qian (Alfred) | Corporate Strategy & AI Researcher"
 description: "Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work."
 sidebar_intro: |
   Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
