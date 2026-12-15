@@ -1,11 +1,8 @@
----
-sidebar_intro: |
-  Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
+Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
 
-  My work covers corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business development.
+My work covers corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business development.
 
-  Alongside industry practice, my research at The Hong Kong Polytechnic University examines AI-enabled business transformation, digital intermediation, and the governance of AI-generated analytical work. ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384).
----
+Alongside industry practice, my research at The Hong Kong Polytechnic University examines AI-enabled business transformation, digital intermediation, and the governance of AI-generated analytical work. ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384).
 
 ## Professional experience
 
