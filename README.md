@@ -21,14 +21,16 @@ My industry experience spans digital platforms, healthcare technology, and AI-en
 
 ## Open research and methodology
 
-- [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) is an open-source AI agent skill and analytical methodology for industry research, commercial and financial due diligence, quality of earnings, and valuation. It includes reproducible cases, evaluation procedures, and a public documentation site. Current release v1.2.0, [Zenodo DOI 10.5281/zenodo.25231296](https://doi.org/10.5281/zenodo.25231296); the all-versions concept DOI is [10.5281/zenodo.24681411](https://doi.org/10.5281/zenodo.24681411) and the v1.1.9 archive is [10.5281/zenodo.24739474](https://doi.org/10.5281/zenodo.24739474). [Documentation site](https://alfredqianqian.github.io/Business-Investment-Intelligence/).
+- [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) — open-source AI agent skill and analytical methodology for industry research, commercial and financial due diligence, quality of earnings, and valuation. Reproducible cases, evaluation procedures and a public documentation site. Current release v1.2.0, archived at [DOI 10.5281/zenodo.25231296](https://doi.org/10.5281/zenodo.25231296). [Documentation site](https://alfredqianqian.github.io/Business-Investment-Intelligence/).
 - [AI-Native Business Casebook](https://github.com/AlfredQianQian/ai-native-business-casebook) is an evidence-led research collection on AI products and businesses as the carriers that deliver AI capability to customers. It holds 26 cases, 27 entities, and 30 entity-period records with claim-level evidence registers, a completed evidence-coverage audit, and a CI-validated dataset. Current release v2.4.8, [Zenodo DOI 10.5281/zenodo.25045312](https://doi.org/10.5281/zenodo.25045312). [Documentation site](https://alfredqianqian.github.io/ai-native-business-casebook/).
 
 The two projects study different objects: established businesses and investment value in BII, and AI products with their value-capture mechanisms in the Casebook. They share an evidence standard but remain independent research projects.
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/) · [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-3578-4384) · [BII documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/) · [Casebook documentation](https://alfredqianqian.github.io/ai-native-business-casebook/) · [GitHub](https://github.com/AlfredQianQian)
+[LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/)
+
+[Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-3578-4384)
 
 <script type="application/ld+json">
 {

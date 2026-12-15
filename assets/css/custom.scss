@@ -1,0 +1,98 @@
+---
+---
+/* Personal site visual refresh — palette, typography and spacing only.
+   No changes to content, copy or section structure. */
+
+body {
+  background-color: #fbfaf8;
+  color: #4b5563;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", serif;
+  color: #16202e;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin-top: 2.4em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid #e6e1d7;
+  font-weight: 600;
+}
+
+section > p:first-of-type {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #1f2937;
+}
+
+a {
+  color: #1f4e79;
+  transition: color 0.15s ease;
+}
+
+a:hover, a:focus {
+  color: #12314e;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+header h1 a {
+  color: #16202e;
+}
+
+header p {
+  color: #6b7280;
+}
+
+header p.view a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid #d8d2c6;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+header p.view a:hover {
+  text-decoration: none;
+  border-color: #1f4e79;
+  color: #1f4e79;
+}
+
+section ul {
+  padding-left: 1.2em;
+}
+
+section li {
+  margin-bottom: 0.6em;
+}
+
+section li::marker {
+  color: #b08d57;
+}
+
+em {
+  color: #374151;
+}
+
+strong {
+  color: #16202e;
+}
+
+footer {
+  color: #9ca3af;
+}
+
+@media print, screen and (max-width: 960px) {
+  section {
+    border-color: #e6e1d7;
+  }
+}
