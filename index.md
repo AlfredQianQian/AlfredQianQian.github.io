@@ -1,4 +1,6 @@
 ---
+title: "Qian Qian (Alfred) | Corporate Strategy & AI Researcher"
+description: "Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work."
 sidebar_intro: |
   Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
 
@@ -6,6 +8,7 @@ sidebar_intro: |
 
   Alongside industry practice, my research at The Hong Kong Polytechnic University examines AI-enabled business transformation, digital intermediation, and the governance of AI-generated analytical work. ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384).
 ---
+
 ## Professional experience
 
 My industry experience spans digital platforms, healthcare technology, and AI-enabled hardware businesses. Across these sectors I have worked on strategic decision-making, business development, investment and partnership assessment, and new-venture incubation. That background is where the research questions come from.
