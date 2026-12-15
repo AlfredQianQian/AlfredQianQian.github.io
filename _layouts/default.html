@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% capture seo_output %}{% seo %}{% endcapture %}
-{% if page.seo_title %}{{ seo_output | replace_first: '<title>', '<!--' | replace_first: '</title>', '-->' }}
+{% if page.seo_title %}{% assign og_old = 'content="' | append: seo_tag.page_title | append: '"' %}{% assign og_new = 'content="' | append: page.seo_title | append: '"' %}{% assign seo_fixed = seo_output | replace_first: '<title>', '<!--' | replace_first: '</title>', '-->' | replace: og_old, og_new %}{{ seo_fixed }}
     <title>{{ page.seo_title }}</title>{% else %}{{ seo_output }}{% endif %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <!--[if lt IE 9]>
