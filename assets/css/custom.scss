@@ -120,6 +120,39 @@ footer {
   color: #9ca3af;
 }
 
+/* The theme pins both header and footer with position: fixed on wide
+   screens, so a taller sidebar overlaps the footer. Let both flow in
+   the document instead and give the footer a full-width rule. */
+@media screen and (min-width: 961px) {
+  header {
+    position: static;
+    float: left;
+  }
+
+  .wrapper::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  footer {
+    position: static;
+    float: none;
+    clear: both;
+    width: auto;
+    margin: 48px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid #e6e1d7;
+  }
+}
+
+@media print, screen and (max-width: 960px) {
+  footer {
+    clear: both;
+    margin-top: 28px;
+  }
+}
+
 @media print, screen and (max-width: 960px) {
   section {
     border-color: #e6e1d7;
