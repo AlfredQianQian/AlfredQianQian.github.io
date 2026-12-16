@@ -118,28 +118,38 @@ strong {
 
 footer {
   color: #9ca3af;
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #e6e1d7;
 }
 
 /* The theme pins both header and footer with position: fixed on wide
-   screens, so a taller sidebar overlaps the footer. Let both flow in
-   the document instead and give the footer a full-width rule. */
+   screens, and uses floats for the two columns. A taller sidebar then
+   overlaps the footer. Switch the wrapper to flex so the footer always
+   occupies its own full-width row below both columns. */
 @media screen and (min-width: 961px) {
-  header {
-    position: static;
-    float: left;
+  .wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
   }
 
-  .wrapper::after {
-    content: "";
-    display: table;
-    clear: both;
+  header {
+    position: static;
+    float: none;
+    width: 270px;
+  }
+
+  section {
+    float: none;
+    width: 500px;
   }
 
   footer {
     position: static;
     float: none;
-    clear: both;
-    width: auto;
+    width: 100%;
     margin: 48px 0 0;
     padding-top: 16px;
     border-top: 1px solid #e6e1d7;
